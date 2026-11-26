@@ -2,7 +2,7 @@
 
 | Component | Specification |
 | --- | --- |
-| CPU Model Name and Cores | YOUR_REAL_CPU_MODEL, X cores |
-| Total and Available RAM | Total: XGi, Available: YGi |
-| Primary Storage Size and Type | XGB, SSD or HDD |
-| Operating System and Kernel Version | YOUR_OS_NAME, YOUR_KERNEL_VERSION |
+| CPU Model Name and Cores | Intel Core i7-..., 8 cores |
+| Total and Available RAM | Total: 16Gi, Available: 10Gi |
+| Primary Storage Size and Type | 512G SSD |
+| Operating System and Kernel Version | Ubuntu 24.04 LTS, LINUX 6.8.0-... |
