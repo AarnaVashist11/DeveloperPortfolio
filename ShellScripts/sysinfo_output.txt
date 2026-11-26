@@ -1,0 +1,13 @@
+============================================================
+Name: Aarna Vashist | Roll No: 2601730401 | Date: 2026-11-26 16:08:48
+============================================================
+CPU Model : 13th Gen Intel(R) Core(TM) i5-13420H
+CPU Cores : 12
+Memory    : Total: 7.6Gi, Used: 519Mi
+
+Top 3 Processes by CPU Usage:
+    921 head             0.0
+    920 sort             0.0
+    919 ps               0.0
+============================================================
+Report generated successfully.
