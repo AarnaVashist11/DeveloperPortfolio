@@ -14,3 +14,4 @@ A capstone portfolio covering Linux system profiling, Bash shell automation, Git
 ## Profiles
 * **GitHub:** [https://github.com/AarnaVashist11](https://github.com/AarnaVashist11)
 * **LinkedIn:** [https://www.linkedin.com/in/aarna-vashist-aa11043a5/](https://www.linkedin.com/in/aarna-vashist-aa11043a5/)
+* **GitHub Pages Portfolio:** [https://aarnavashist11.github.io/DeveloperPortfolio/](https://aarnavashist11.github.io/DeveloperPortfolio/)
