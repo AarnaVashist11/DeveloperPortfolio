@@ -1,6 +1,6 @@
 # DeveloperPortfolio
 
-**Student:** Aarna Vashist | **Roll No:** 2601730401
+**Student:** Aarna Vashist | **Roll No:** 2601730401 | **Section:** G
 
 A capstone portfolio covering Linux system profiling, Bash shell automation, GitHub & REST API workflows, and portfolio documentation.
 
